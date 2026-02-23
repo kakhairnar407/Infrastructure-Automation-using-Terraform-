@@ -1,0 +1,9 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.log
+
+# Sensitive files
+*.pem
+terraform.tfvars
